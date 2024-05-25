@@ -1,1 +1,1 @@
-Welcome to the dota2 wiki!
+[翻訳のしおり](/翻訳のしおり)を見てみよう
