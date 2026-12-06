@@ -25,6 +25,7 @@ Dota 2の非公式日本語化Modの翻訳ガイドです。作業に合わせ�
 | `Anti-Mage` | `アンチメイジ` | ヒーロー名は英語表記のままにします。 |
 | `Zombie` | `Zombies`、`ゾンビ` | 一般名のように見えても、UndyingのTombstoneが召喚するユニットの名前は`Zombie`に統一します。 |
 | `Techies` | `Techie` | 3人組として登場する名前なので、複数形を残します。 |
+| `Magic Wandレシピ` | `Magic Wand Recipe`、`Magic Wand レシピ` | アイテムのレシピ名（`DOTA_Tooltip_Ability_item_recipe_*`）では、アイテム名は英語のままにし、固有名詞ではない`Recipe`だけを例外としてカタカナの「レシピ」と表記します。間にスペースは入れません。 |
 
 ## 表記
 
